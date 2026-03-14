@@ -1,0 +1,42 @@
+body{
+    font-family: Arial;
+    background-color: #007377;
+}
+
+header{
+    background-color: rgb(0, 0, 0);
+    padding: 15px;
+    text-align: center;
+}
+
+
+form{
+    width: 60%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+select{
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    font-size: 16px;
+    border: 1px solid #5400f0;
+    border-radius: 5px;
+}
+
+input[type="radio"]{
+    margin: 5px;
+}
+button, input[type="submit"]{
+    padding: 10px 20px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
